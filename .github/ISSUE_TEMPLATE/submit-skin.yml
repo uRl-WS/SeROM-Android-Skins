@@ -6,19 +6,19 @@ body:
   - type: markdown
     attributes:
       value: |
-        Merci de partager votre skin avec la communauté **SéROM** !
-        Créez facilement votre fichier `.seromskin` et son `preview.png` sur **[serom.app/skins](https://serom.app/skins)**.
+        Merci de partager votre skin avec la communauté **SéROM** ! / Thank you for sharing your skin with the **SeROM** community!
+        Créez facilement votre `.seromskin` et son `preview.png` sur **[serom.app/skins](https://serom.app/skins)** · **[serom.app/en/skins](https://serom.app/en/skins)**.
 
   - type: input
     id: skin_name
     attributes:
       label: Nom du skin / Skin name
-      placeholder: "Ex. Horizon Carbon PSP"
+      placeholder: "Ex. Prism Ice PSP"
     validations:
       required: true
 
   - type: dropdown
-    id: console_id
+    id: console
     attributes:
       label: Console cible / Target console
       options:
@@ -37,28 +37,45 @@ body:
       required: true
 
   - type: input
-    id: author_name
+    id: author
     attributes:
-      label: Pseudo auteur / Author handle
+      label: Pseudo auteur / Creator handle
       placeholder: "Votre pseudo affiché dans la galerie"
     validations:
       required: true
+
+  - type: input
+    id: orientations
+    attributes:
+      label: Orientations incluses / Included orientations
+      placeholder: "Portrait & Paysage / Portrait only / Landscape only"
+    validations:
+      required: false
+
+  - type: input
+    id: derived_from
+    attributes:
+      label: Basé sur un skin existant (si Remix) / Based on an existing skin (if Remix)
+      description: Rempli automatiquement si vous avez utilisé « Remixer » dans le Studio. Laissez vide pour une création 100 % nouvelle.
+      placeholder: "Ex. ps1-vapor-smoke-crystal (SéROM)"
+    validations:
+      required: false
 
   - type: textarea
     id: description
     attributes:
       label: Description & fichiers (.seromskin + preview.png)
       description: Glissez-déposez directement votre image `preview.png` et votre fichier `.seromskin` (renommé en `.zip` si GitHub refuse l'extension `.seromskin`) dans cette zone.
-      placeholder: "Décrivez votre skin (couleurs, portrait/paysage…) puis glissez vos fichiers ici."
+      placeholder: "Décrivez votre skin puis glissez-déposez vos fichiers ici."
     validations:
       required: true
 
   - type: checkboxes
     id: originality_check
     attributes:
-      label: Charte anti-copyright & licence / Originality & license
+      label: Charte anti-copyright, anti-plagiat & licence / Policy & license
       options:
-        - label: Je certifie que ce skin est une création 100 % originale, sans aucun logo officiel de marque (Nintendo, Sony, Sega…) ni personnage sous copyright.
+        - label: Je certifie que ce skin est une création originale (ou un remix créditant son auteur d’origine), sans logo officiel de marque (Nintendo, Sony, Sega…) ni personnage sous copyright.
           required: true
-        - label: J’accepte que ce skin soit publié gratuitement dans la galerie serom.app/skins sous licence CC BY 4.0 (avec mon crédit d’auteur).
+        - label: J’accepte que ce skin soit publié gratuitement sur serom.app/skins sous licence CC BY 4.0 (avec mon crédit d’auteur).
           required: true

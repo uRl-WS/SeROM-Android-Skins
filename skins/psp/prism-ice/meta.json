@@ -1,0 +1,19 @@
+{
+  "slug": "prism-ice",
+  "name": "Prism Ice",
+  "author": "SéROM (Thomas Perrot)",
+  "authorUrl": "https://serom.app",
+  "consoleId": "psp",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "official": true,
+  "descriptionFr": "Coque polycarbonate glacé translucide à pistes argent/cuivre, reflets prismatiques cyan-violet, boutons cristal givrés et stick analogique lumineux.",
+  "descriptionEn": "Glacial frosted translucent polycarbonate shell with subtle silver & copper circuit traces, cyan-to-violet prism highlights, crystalline buttons, and glowing analog ring.",
+  "tags": [
+    "officiel",
+    "prism",
+    "translucent",
+    "16:9"
+  ],
+  "updatedAt": "2026-12-23"
+}

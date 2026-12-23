@@ -1,0 +1,19 @@
+{
+  "slug": "walnut-brass-atelier",
+  "name": "Walnut & Brass Atelier",
+  "author": "SéROM (Thomas Perrot)",
+  "authorUrl": "https://serom.app",
+  "consoleId": "gba",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "official": true,
+  "descriptionFr": "Noyer satiné foncé incrusté dans un cadre bronze anodisé, biseau d’écran laiton brossé, haut-parleurs circulaires et touches A/B ivoire cerclées d’or.",
+  "descriptionEn": "Satin dark American walnut fascia inlaid in a dark bronze frame with brushed-brass 3:2 bezel, circular speaker perforations, and warm ivory A/B buttons with gold rims.",
+  "tags": [
+    "officiel",
+    "wood",
+    "brass",
+    "atelier"
+  ],
+  "updatedAt": "2026-12-23"
+}

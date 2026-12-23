@@ -1,0 +1,19 @@
+{
+  "slug": "vapor-smoke-crystal",
+  "name": "Vapor Smoke Crystal",
+  "author": "SéROM (Thomas Perrot)",
+  "authorUrl": "https://serom.app",
+  "consoleId": "ps1",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "official": true,
+  "descriptionFr": "Coque verre fumé profond à micro-architecture interne, fibres lumineuses turquoise électrique, cadre néon 4:3, double stick analogique et 4 gâchettes L1/L2/R1/R2.",
+  "descriptionEn": "Deep smoked crystal glass shell with layered internal micro-architecture, electric-turquoise fiber-optic light guides, neon 4:3 bezel, dual analog sticks, and quad L1/L2/R1/R2 triggers.",
+  "tags": [
+    "officiel",
+    "smoked",
+    "cyber",
+    "dual-stick"
+  ],
+  "updatedAt": "2026-12-23"
+}
