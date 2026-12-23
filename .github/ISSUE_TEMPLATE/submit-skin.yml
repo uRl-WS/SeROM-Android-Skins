@@ -1,0 +1,64 @@
+name: Proposer un skin communautaire / Submit a Skin
+description: Partagez votre création .seromskin dans la galerie officielle serom.app/skins
+title: "[Skin] "
+labels: ["skin-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de partager votre skin avec la communauté **SéROM** !
+        Créez facilement votre fichier `.seromskin` et son `preview.png` sur **[serom.app/skins](https://serom.app/skins)**.
+
+  - type: input
+    id: skin_name
+    attributes:
+      label: Nom du skin / Skin name
+      placeholder: "Ex. Horizon Carbon PSP"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: console_id
+    attributes:
+      label: Console cible / Target console
+      options:
+        - psp
+        - ps1
+        - n64
+        - ds
+        - gba
+        - gbc
+        - gb
+        - snes
+        - nes
+        - md
+        - gg
+    validations:
+      required: true
+
+  - type: input
+    id: author_name
+    attributes:
+      label: Pseudo auteur / Author handle
+      placeholder: "Votre pseudo affiché dans la galerie"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description & fichiers (.seromskin + preview.png)
+      description: Glissez-déposez directement votre image `preview.png` et votre fichier `.seromskin` (renommé en `.zip` si GitHub refuse l'extension `.seromskin`) dans cette zone.
+      placeholder: "Décrivez votre skin (couleurs, portrait/paysage…) puis glissez vos fichiers ici."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: originality_check
+    attributes:
+      label: Charte anti-copyright & licence / Originality & license
+      options:
+        - label: Je certifie que ce skin est une création 100 % originale, sans aucun logo officiel de marque (Nintendo, Sony, Sega…) ni personnage sous copyright.
+          required: true
+        - label: J’accepte que ce skin soit publié gratuitement dans la galerie serom.app/skins sous licence CC BY 4.0 (avec mon crédit d’auteur).
+          required: true

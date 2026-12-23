@@ -1,0 +1,48 @@
+name: Validate skins & rebuild catalog
+
+on:
+  pull_request:
+    paths:
+      - "skins/**"
+      - "scripts/**"
+  push:
+    branches:
+      - main
+    paths:
+      - "skins/**"
+      - "scripts/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  validate-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validate skins & generate catalog.json
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            node scripts/build-catalog.mjs --check
+          else
+            node scripts/build-catalog.mjs
+          fi
+
+      - name: Commit updated catalog.json on main
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet catalog.json; then
+            git add catalog.json
+            git commit -m "chore(catalog): mise a jour automatique de catalog.json"
+            git push
+          fi
