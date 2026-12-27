@@ -1,0 +1,19 @@
+{
+  "slug": "super-studio-92",
+  "name": "Super Studio 92",
+  "author": "SéROM",
+  "authorUrl": "https://serom.app",
+  "consoleId": "snes",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "official": true,
+  "descriptionFr": "Coque mate gris pierre chaleureux d’inspiration studio 1992, cadre ardoise 4:3, gâchettes L/R affleurantes et losange 4 couleurs X/Y/A/B haute lisibilité.",
+  "descriptionEn": "Warm matte stone-grey 1992 studio shell with slate 4:3 bezel, flush L/R triggers, charcoal D-pad, and high-contrast 4-color X/Y/A/B diamond buttons.",
+  "tags": [
+    "officiel",
+    "studio",
+    "matte",
+    "16-bit"
+  ],
+  "updatedAt": "2026-12-27"
+}

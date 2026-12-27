@@ -1,0 +1,19 @@
+{
+  "slug": "arcadia-slate-90",
+  "name": "Arcadia Slate 90",
+  "author": "SéROM",
+  "authorUrl": "https://serom.app",
+  "consoleId": "gg",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "official": true,
+  "descriptionFr": "Coque graphite-ardoise brossée, cadre noir piano cerclé cyan lumineux, boutons 1/2 rétro-éclairés cyan et bouton Start bleu électrique.",
+  "descriptionEn": "Brushed dark graphite-slate shell with glossy piano-black bezel, luminous cyan-accented 1/2 face buttons, tactile D-pad, and signature electric-blue Start pill.",
+  "tags": [
+    "officiel",
+    "slate",
+    "cyan",
+    "portable"
+  ],
+  "updatedAt": "2026-12-27"
+}

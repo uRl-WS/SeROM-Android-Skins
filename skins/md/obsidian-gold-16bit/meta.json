@@ -1,0 +1,19 @@
+{
+  "slug": "obsidian-gold-16bit",
+  "name": "Obsidian Gold 16-Bit",
+  "author": "SéROM",
+  "authorUrl": "https://serom.app",
+  "consoleId": "md",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "official": true,
+  "descriptionFr": "Métal brossé noir obsidienne à liserés or champagne, cadre 4:3 doré et disposition 6 boutons X/Y/Z + A/B/C cerclés d’or haute précision.",
+  "descriptionEn": "Brushed obsidian-black metal shell with champagne-gold metallic bezel, tactile D-pad, and precision 6-button X/Y/Z + A/B/C arcade layout with gold rims.",
+  "tags": [
+    "officiel",
+    "obsidian",
+    "gold",
+    "6-button"
+  ],
+  "updatedAt": "2026-12-27"
+}
