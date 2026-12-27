@@ -1,0 +1,19 @@
+{
+  "slug": "tokyo-copper-83",
+  "name": "Tokyo Copper 83",
+  "author": "SéROM",
+  "authorUrl": "https://serom.app",
+  "consoleId": "nes",
+  "version": "1.1.0",
+  "license": "CC-BY-4.0",
+  "official": true,
+  "descriptionFr": "Hommage collector 1983 bi-ton ivoire crème et plaques métalliques cuivre champagne brossé, cadre bordeaux profond, croix anthracite mate et boutons B/A rouge carmin.",
+  "descriptionEn": "1983 collector-inspired warm ivory-cream shell with brushed champagne-copper metallic plates, deep burgundy bezel, matte charcoal D-pad, and crimson-red B/A buttons.",
+  "tags": [
+    "officiel",
+    "copper",
+    "ivory",
+    "8-bit"
+  ],
+  "updatedAt": "2026-12-27"
+}

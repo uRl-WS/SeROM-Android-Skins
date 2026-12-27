@@ -1,0 +1,19 @@
+{
+  "slug": "mono-brass-89",
+  "name": "Mono Brass 89",
+  "author": "SéROM",
+  "authorUrl": "https://serom.app",
+  "consoleId": "gb",
+  "version": "1.1.0",
+  "license": "CC-BY-4.0",
+  "official": true,
+  "descriptionFr": "Aluminium micro-billé titane-argent à vis usinées, cadre anthracite 10:9 avec LED rouge et filets bordeaux/marine, croix noire mate et boutons B/A bordeaux brillant inspirés de 1989.",
+  "descriptionEn": "Micro-blasted titanium-silver aluminum shell with corner screws, charcoal 10:9 bezel with red power LED and accent stripes, matte black D-pad, and glossy deep-burgundy B/A buttons.",
+  "tags": [
+    "officiel",
+    "titanium",
+    "metal",
+    "8-bit"
+  ],
+  "updatedAt": "2026-12-27"
+}

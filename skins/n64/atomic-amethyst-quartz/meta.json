@@ -1,0 +1,19 @@
+{
+  "slug": "atomic-amethyst-quartz",
+  "name": "Atomic Amethyst Quartz",
+  "author": "SéROM",
+  "authorUrl": "https://serom.app",
+  "consoleId": "n64",
+  "version": "1.1.0",
+  "license": "CC-BY-4.0",
+  "official": true,
+  "descriptionFr": "Coque polycarbonate cristal améthyste fumé laissant voir ses pistes dorées, stick 3D usiné à repères citron néon, boutons verre fumé Z/B/A, pavé C ambré et bouton Start rubis.",
+  "descriptionEn": "Translucent smoky amethyst-quartz polycarbonate shell revealing gold micro-traces, machined 3D analog stick with neon-lime ticks, smoked-glass Z/B/A buttons, amber C-buttons, and ruby Start.",
+  "tags": [
+    "officiel",
+    "translucent",
+    "amethyst",
+    "64-bit"
+  ],
+  "updatedAt": "2026-12-27"
+}

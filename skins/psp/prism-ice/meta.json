@@ -4,16 +4,16 @@
   "author": "SéROM",
   "authorUrl": "https://serom.app",
   "consoleId": "psp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "license": "CC-BY-4.0",
   "official": true,
-  "descriptionFr": "Coque polycarbonate glacé translucide à pistes argent/cuivre, reflets prismatiques cyan-violet, boutons cristal givrés et stick analogique lumineux.",
-  "descriptionEn": "Glacial frosted translucent polycarbonate shell with subtle silver & copper circuit traces, cyan-to-violet prism highlights, crystalline buttons, and glowing analog ring.",
+  "descriptionFr": "Coque polycarbonate glacé translucide à pistes argent/cuivre, reflets prismatiques, croix et touches cristal givrées et stick analogique lumineux mobile.",
+  "descriptionEn": "Frosted translucent polycarbonate shell with fine silver/copper internal circuit traces, subtle prismatic rim reflections, crystal buttons, and glowing movable analog stick.",
   "tags": [
     "officiel",
     "prism",
     "translucent",
     "16:9"
   ],
-  "updatedAt": "2026-12-23"
+  "updatedAt": "2026-12-27"
 }
